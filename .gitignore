@@ -216,3 +216,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files
+data/raw/*
+data/interim/*
+data/processed/*
+data/parquet/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/parquet/.gitkeep
+
+# Database files
+database/*.db
+database/*.duckdb
+database/*.sqlite
+
+# Model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Large outputs
+figures/*.html
+reports/*.pdf
+
+# macOS
+.DS_Store
+
